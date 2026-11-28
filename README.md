@@ -10,6 +10,3 @@ This repository contains Python programs based on loops.
 - Counting Elements
 - Sum of Digits
 
-### Language
-Python 3
-
